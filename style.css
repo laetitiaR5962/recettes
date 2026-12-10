@@ -1,0 +1,59 @@
+/* Personnalisation du thème Docsify "vue" — modifie surtout les variables du :root */
+:root {
+  --theme-color: #c2571a; /* couleur des liens, titres du menu, surlignage */
+  --base-background-color: #fffaf5; /* fond de la page */
+  --base-font-size: 17px;
+  --content-max-width: 760px;
+  --sidebar-width: 280px;
+  --sidebar-background: #fff3e8;
+  --heading-font: Georgia, "Times New Roman", serif;
+}
+
+/* Titres */
+.markdown-section h1,
+.markdown-section h2,
+.markdown-section h3 {
+  font-family: var(--heading-font);
+  color: #3b2a1e;
+}
+
+.markdown-section h1 {
+  border-bottom: 2px solid var(--theme-color);
+  padding-bottom: 0.3em;
+}
+
+/* Images de recettes */
+.markdown-section img {
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Citations utilisées comme astuces */
+.markdown-section blockquote {
+  background: #fff0e0;
+  border-left: 4px solid var(--theme-color);
+  border-radius: 0 8px 8px 0;
+  color: #5a4331;
+}
+
+/* Tableaux */
+.markdown-section table th {
+  background: var(--theme-color);
+  color: #fff;
+}
+
+/* Barre de recherche */
+.sidebar .search input {
+  border-radius: 8px;
+  border: 1px solid #e0c4a8;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  :root {
+    --base-font-size: 16px;
+  }
+  .markdown-section {
+    padding: 20px 15px 40px;
+  }
+}
