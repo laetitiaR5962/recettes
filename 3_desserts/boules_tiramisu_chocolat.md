@@ -1,4 +1,4 @@
-# Boules Tiramisu au chocolat
+# Boules tiramisu au chocolat
 
 **Préparation** : 10 min · **Pour** : environ 12 à 15 boules
 
@@ -19,7 +19,7 @@
 6. **Réfrigérer :** Placez les boules au frais avant de déguster.
 
 ## Notes
-> *Astuce ultra-gourmande :* Vous pouvez cacher au centre de chaque boule une noisette entière, un carré de chocolat blanc ou une pointe de pâte à tartiner.
+> Astuce ultra-gourmande : Vous pouvez cacher au centre de chaque boule une noisette entière, un carré de chocolat blanc ou une pointe de pâte à tartiner.
 
 ## Tags
 #chocolat #tiramisu #rapide #sans-cuisson
