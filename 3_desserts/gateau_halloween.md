@@ -2,22 +2,22 @@
 
 ## Ingrédients
 
-### Pour le gâteau :
-* 100 g de sucre
-* 4 oeufs
-* 130 g de beurre
-* 250 g de chocolat noir fondu
-* 100 g de farine
-* 1 sachet de levure chimique
-* 2 cuillères à soupe de cacao non sucré *(optionnel selon version)*
+### Pour le gâteau
+- 100 g de sucre
+- 4 oeufs
+- 130 g de beurre
+- 250 g de chocolat noir fondu
+- 100 g de farine
+- 1 sachet de levure chimique
+- 2 c. à soupe de cacao non sucré *(optionnel selon version)*
 
-### Pour le glaçage & la décoration :
-* 100 g de chocolat noir fondu
+### Pour le glaçage & la décoration
+- 100 g de chocolat noir fondu
   *(OU version Halloween : chocolat blanc fondu + gouttes de colorant alimentaire rouge et jaune pour obtenir un joli orange)*
-* un peu de crème légère (12% ou 15%) ou 30 % si vous voulez que ça fige plus
-* Vermicelles de couleur ou vermicelles spécial Halloween
+- un peu de crème légère (12% ou 15%) ou 30 % si vous voulez que ça fige plus
+- Vermicelles de couleur ou vermicelles spécial Halloween
 
-## Étapes
+## Préparation
 1. Fais fondre le chocolat noir avec le beurre.
 2. Dans un saladier, mélange les oeufs avec le sucre.
 3. Ajoute le mélange chocolat/beurre fondu (ainsi que le lait si vous suivez la version avec cacao).
@@ -26,4 +26,4 @@
 6. **Pour le glaçage :** Recouvre le gâteau une fois refroidi avec le glaçage préparé, puis décore avec les vermicelles.
 
 ## Tags
-#chocolat #halloween
+#chocolat #halloween #gâteau #anniversaire

@@ -1,18 +1,14 @@
 # Biscuits Banane & Avoine
-Biscuits moelleux banane et avoine, sans sucre ajouté — une collation saine et prête en un rien de temps !
+> Biscuits moelleux banane et avoine, sans sucre ajouté — une collation saine et prête en un rien de temps !
 
-**Temps de préparation :** 5 min  
-**Temps de cuisson :** 15 min  
-**Temps total :** 20 min  
-**Catégorie :** Dessert, Collation  
-**Date :** 13/11/2026  
+**Préparation** : 5 min · **Cuisson** : 15 min
 
 ## Ingrédients
 - 2 bananes bien mûres
-- 100g flocons d'avoine
-- 30g pépites de chocolat noir (optionnel)
+- 100 g de flocons d'avoine
+- 30 g de pépites de chocolat noir (optionnel)
 
-## Étapes
+## Préparation
 1. Préchauffez le four à 180°C.
 2. Écrasez les bananes dans un bol jusqu'à obtenir une purée lisse.
 3. Ajoutez les flocons d'avoine et mélangez jusqu'à homogénéité.
@@ -21,4 +17,4 @@ Biscuits moelleux banane et avoine, sans sucre ajouté — une collation saine e
 6. Enfournez 15 minutes puis laissez refroidir quelques minutes avant de déguster.
 
 ## Tags
-#biscuits #banane #avoine #healthy
+#biscuit #banane #avoine #healthy #chocolat #rapide

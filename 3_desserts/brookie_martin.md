@@ -1,37 +1,30 @@
 # Brookie (recette de Martin)
 
-Un dessert ultra-gourmand composé d'une couche de brownie fondante surmontée d'une couche de cookie moelleuse et légèrement croustillante.
+> Un dessert ultra-gourmand composé d'une couche de brownie fondante surmontée d'une couche de cookie moelleuse et légèrement croustillante.
 
-**Temps de préparation :** 20 min\
-**Temps de cuisson :** 25 à 30 min\
-**Temps total :** 50 min environ\
-**Portions :** 8 à 10\
-**Catégorie :** Dessert\
-**Cuisine :** Américaine / Française\
-**Régime :** Végétarien\
-**Date :** 10/12/2026
+**Préparation** : 20 min · **Cuisson** : 25 à 30 min · **Pour** : 8 à 10 personnes
 
 ## Ingrédients
 
 ### Pâte à brownie
 
--   150 g de chocolat noir
--   100 g de beurre
--   100 g de sucre
--   2 œufs
--   50 g de farine
+- 150 g de chocolat noir
+- 100 g de beurre
+- 100 g de sucre
+- 2 œufs
+- 50 g de farine
 
 ### Pâte à cookie
 
--   120 g de beurre mou
--   100 g de cassonade
--   1 œuf
--   180 g de farine
--   1/2 sachet de levure chimique
--   100 g de pépites de chocolat
--   1 pincée de sel
+- 120 g de beurre mou
+- 100 g de cassonade
+- 1 œuf
+- 180 g de farine
+- ½ sachet de levure chimique
+- 100 g de pépites de chocolat
+- 1 pincée de sel
 
-## Étapes
+## Préparation
 
 ### Pâte à brownie
 
@@ -59,17 +52,14 @@ Un dessert ultra-gourmand composé d'une couche de brownie fondante surmontée d
 
 ## Notes
 
--   Le robot pâtissier remplace le Thermomix pour le mélange des pâtes ; il ne chauffe pas les ingrédients. Le chocolat et le beurre doivent donc être fondus séparément, au bain-marie ou au micro-ondes.
--   Utiliser la feuille (batteur plat) pour la pâte à cookie. Pour la pâte à brownie, le fouet ou la feuille convient ; mélanger sans trop incorporer d'air.
--   Ne pas trop travailler les pâtes après l'ajout de la farine, afin de conserver une texture tendre.
--   Le temps de cuisson dépend du four et du moule. Commencer à vérifier vers 25 minutes : une lame plantée au centre peut ressortir avec quelques miettes humides, mais pas avec de la pâte liquide.
--   Pour un brookie très fondant, éviter de prolonger la cuisson. Le centre se raffermit en refroidissant.
--   Délicieux légèrement tiède avec une boule de glace à la vanille.
+> - Utiliser la feuille (batteur plat) pour la pâte à cookie. Pour la pâte à brownie, le fouet ou la feuille convient ; mélanger sans trop incorporer d'air.
+> - Ne pas trop travailler les pâtes après l'ajout de la farine, afin de conserver une texture tendre.
+> - Le temps de cuisson dépend du four et du moule. Commencer à vérifier vers 25 minutes : une lame plantée au centre peut ressortir avec quelques miettes humides, mais pas avec de la pâte liquide.
+> - Pour un brookie très fondant, éviter de prolonger la cuisson. Le centre se raffermit en refroidissant.
+> - Délicieux légèrement tiède avec une boule de glace à la vanille.
 
-## Nutrition
-
+## Infos nutritionnelles
 Valeurs nutritionnelles non calculées.
 
 ## Tags
-
-#brookie #brownie #cookie #chocolat #dessert
+#brookie #brownie #cookie #chocolat #dessert #thermomix #micro-ondes

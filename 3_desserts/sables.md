@@ -1,14 +1,14 @@
 # Sablés
 
 ## Ingrédients
-* 120 g de beurre mou
-* 100 g de sucre glace
-* 1 pincée de sel
-* 1 oeuf
-* 30 g de poudre d’amande
-* 250 g de farine
+- 120 g de beurre mou
+- 100 g de sucre glace
+- 1 pincée de sel
+- 1 oeuf
+- 30 g de poudre d’amande
+- 250 g de farine
 
-## Étapes
+## Préparation
 1. Dans un saladier, mélanger le beurre mou avec le sucre glace à l’aide d’une spatule jusqu’à obtenir une texture crémeuse.
 2. Ajouter l’oeuf et la pincée de sel.
 3. Incorporer la poudre d’amande et la farine.
@@ -20,4 +20,4 @@
 9. Laisser refroidir avant de déguster.
 
 ## Tags
-#sablés #noël
+#sablés #noël #biscuit #amande

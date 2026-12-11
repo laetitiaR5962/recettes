@@ -1,16 +1,16 @@
-# Assaisonnement pour Salade
+# Assaisonnement pour salade
 
 ## Ingrédients
-* Oignon rouge
-* Échalote + échalote en poudre
-* Ail
-* Épices italiennes
-* Sel et poivre
-* Persil
-* Huile d'olive et vinaigre
+- Oignon rouge
+- Échalote + échalote en poudre
+- Ail
+- Épices italiennes
+- Sel et poivre
+- Persil
+- Huile d'olive et vinaigre
 
-## Étapes
+## Préparation
 1. Tout mélanger
 
 ## Tags
-#salé
+#salé #sauce #base

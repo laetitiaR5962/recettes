@@ -7,14 +7,14 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
-racine = Path(__file__).parent
-
-# Fichiers à ne pas lister dans le menu
+racine = Path(__file__).parent  # Fichiers à ne pas lister dans le menu
 IGNORES = {"readme.md", "_sidebar.md", "index.md"}
 # Dossiers à ignorer
-DOSSIERS_IGNORES = {".git", ".github", "node_modules"}
-
-# Libellés affichés dans le menu (clé = nom du dossier sans son numéro, en minuscules).
+DOSSIERS_IGNORES = {
+    ".git",
+    ".github",
+    "node_modules",
+}  # Libellés affichés dans le menu (clé = nom du dossier sans son numéro, en minuscules).
 # Ajoute ici une ligne par nouveau dossier qui a des accents ou un nom particulier.
 LIBELLES = {
     "entrees": "Entrées",
@@ -48,8 +48,6 @@ def cle_dossier(dossier: Path):
         m = re.match(r"^(\d+)", p)
         cle.append((int(m.group(1)) if m else 9999, p.lower()))
     return cle
-
-
 # Ancien lien « retour à l'index » ajouté par le script précédent
 MOTIF_RETOUR = re.compile(r"^\[← Retour à l'index\]\(.*\)\s*$")
 
@@ -89,14 +87,10 @@ fichiers = sorted(f for f in racine.rglob("*.md") if est_valide(f))
 for f in fichiers:
     retirer_lien_retour(f)
 
-menu = ["- [Accueil](/)"]
-
-# Fichiers à la racine
+menu = ["- [Accueil](/)"]  # Fichiers à la racine
 for f in fichiers:
     if f.parent == racine:
-        menu.append(f"- [{titre(f)}]({lien(f)})")
-
-# Sous-dossiers
+        menu.append(f"- [{titre(f)}]({lien(f)})")  # Sous-dossiers
 dossiers = sorted({f.parent for f in fichiers if f.parent != racine}, key=cle_dossier)
 for dossier in dossiers:
     menu.append(f"- {libelle_dossier(dossier)}")
@@ -104,17 +98,15 @@ for dossier in dossiers:
         if f.parent == dossier:
             menu.append(f"  - [{titre(f)}]({lien(f)})")
 
-(racine / "_sidebar.md").write_text("\n".join(menu) + "\n", encoding="utf-8")
-
-# Page d'accueil si elle n'existe pas
+(racine / "_sidebar.md").write_text(
+    "\n".join(menu) + "\n", encoding="utf-8"
+)  # Page d'accueil si elle n'existe pas
 accueil = racine / "README.md"
 if not accueil.exists():
     accueil.write_text(
         "# Mes recettes\n\nUtilise le menu ou la recherche (ingrédient, tag, nom de recette).\n",
         encoding="utf-8",
-    )
-
-# Empêche GitHub Pages de traiter les fichiers avec Jekyll
+    )  # Empêche GitHub Pages de traiter les fichiers avec Jekyll
 (racine / ".nojekyll").touch()
 
 print(f"Menu généré : {len(fichiers)} recettes")
