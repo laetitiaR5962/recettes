@@ -117,6 +117,40 @@
   display: none;
 }
 
+/* Navigation mobile : bouton menu flottant en bas à droite */
+@media (max-width: 768px) {
+  .sidebar-toggle {
+    left: auto !important;
+    right: 16px;
+    bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+    width: 56px !important;
+    height: 56px;
+    padding: 0;
+    border-radius: 50%;
+    background: var(--theme-color) !important;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .sidebar-toggle span {
+    width: 22px;
+    height: 2px;
+    margin: 3px 0;
+    background-color: #fff !important;
+  }
+
+  /* Liens du menu plus faciles à toucher */
+  .sidebar-nav li a {
+    display: block;
+    padding: 8px 0;
+  }
+  .sidebar-nav li.dossier {
+    padding: 10px 0;
+  }
+}
+
 /* Mobile */
 @media (max-width: 600px) {
   :root {
