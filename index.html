@@ -18,6 +18,15 @@
       auto2top: true,
       plugins: [
         function (hook) {
+          // Sur mobile, Docsify referme le menu à chaque clic dans la page.
+          // On ne le laisse se refermer que si l'on touche un lien (une recette, un résultat de recherche).
+          hook.ready(function () {
+            var menu = document.querySelector('.sidebar');
+            if (!menu) return;
+            menu.addEventListener('click', function (e) {
+              if (!e.target.closest('a')) e.stopPropagation();
+            });
+          });
           // Dossiers ouverts, conservés d'une page à l'autre
           var ouverts = new Set();
           hook.doneEach(function () {
