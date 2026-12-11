@@ -14,6 +14,42 @@ IGNORES = {"readme.md", "_sidebar.md", "index.md"}
 # Dossiers à ignorer
 DOSSIERS_IGNORES = {".git", ".github", "node_modules"}
 
+# Libellés affichés dans le menu (clé = nom du dossier sans son numéro, en minuscules).
+# Ajoute ici une ligne par nouveau dossier qui a des accents ou un nom particulier.
+LIBELLES = {
+    "entrees": "Entrées",
+    "plats": "Plats",
+    "desserts": "Desserts",
+}
+
+
+def nettoyer(nom: str) -> str:
+    """'1_entrees' -> 'entrees'"""
+    return re.sub(r"^\d+[_\-\s]+", "", nom)
+
+
+def libelle_partie(nom: str) -> str:
+    propre = nettoyer(nom)
+    if propre.lower() in LIBELLES:
+        return LIBELLES[propre.lower()]
+    propre = propre.replace("_", " ").replace("-", " ")
+    return propre[:1].upper() + propre[1:]
+
+
+def libelle_dossier(dossier: Path) -> str:
+    parts = dossier.relative_to(racine).parts
+    return " / ".join(libelle_partie(p) for p in parts)
+
+
+def cle_dossier(dossier: Path):
+    """Tri par numéro de préfixe (1_, 2_, 10_...), puis par nom ; sans numéro = à la fin."""
+    cle = []
+    for p in dossier.relative_to(racine).parts:
+        m = re.match(r"^(\d+)", p)
+        cle.append((int(m.group(1)) if m else 9999, p.lower()))
+    return cle
+
+
 # Ancien lien « retour à l'index » ajouté par le script précédent
 MOTIF_RETOUR = re.compile(r"^\[← Retour à l'index\]\(.*\)\s*$")
 
@@ -61,10 +97,9 @@ for f in fichiers:
         menu.append(f"- [{titre(f)}]({lien(f)})")
 
 # Sous-dossiers
-dossiers = sorted({f.parent for f in fichiers if f.parent != racine})
+dossiers = sorted({f.parent for f in fichiers if f.parent != racine}, key=cle_dossier)
 for dossier in dossiers:
-    rel = dossier.relative_to(racine).as_posix()
-    menu.append(f"- {rel.replace('/', ' / ').capitalize()}")
+    menu.append(f"- {libelle_dossier(dossier)}")
     for f in fichiers:
         if f.parent == dossier:
             menu.append(f"  - [{titre(f)}]({lien(f)})")

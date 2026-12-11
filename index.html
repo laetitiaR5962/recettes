@@ -14,8 +14,34 @@
       name: 'Mes recettes',
       repo: '',
       loadSidebar: true,
-      subMaxLevel: 2,
+      subMaxLevel: 0,
       auto2top: true,
+      plugins: [
+        function (hook) {
+          // Dossiers ouverts, conservés d'une page à l'autre
+          var ouverts = new Set();
+          hook.doneEach(function () {
+            document.querySelectorAll('.sidebar-nav li').forEach(function (li) {
+              var sousListe = li.querySelector(':scope > ul');
+              var lien = li.querySelector(':scope > a');
+              if (!sousListe || lien) return; // un dossier = texte + sous-liste, sans lien
+              var nom = li.firstChild.textContent.trim();
+              li.classList.add('dossier');
+              // Ouvert si déjà ouvert avant, ou s'il contient la page affichée
+              if (ouverts.has(nom) || li.querySelector('li.active')) {
+                ouverts.add(nom);
+                li.classList.add('ouvert');
+              }
+              li.addEventListener('click', function (e) {
+                if (e.target !== li) return; // ignore les clics sur les recettes
+                li.classList.toggle('ouvert');
+                if (li.classList.contains('ouvert')) ouverts.add(nom);
+                else ouverts.delete(nom);
+              });
+            });
+          });
+        }
+      ],
       search: {
         placeholder: 'Ingrédient, tag, recette…',
         noData: 'Aucun résultat',

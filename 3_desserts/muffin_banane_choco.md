@@ -18,10 +18,13 @@
 6. Enfourne pendant 20 minutes à 180°C
 
 ## Nutrition
-- Calories : 165 kcal
-- Protéines : 5 g
-- Glucides 16 g
-- Lipides : 9 g
+
+| | Pour 1 tranche |
+| --- | --- |
+| Calories | 165 kcal |
+| Protéines | 5g |
+| Glucides | 16g |
+| Lipides | 9g |
 
 ## Tags
 #banane #chocolat #sans_gluten

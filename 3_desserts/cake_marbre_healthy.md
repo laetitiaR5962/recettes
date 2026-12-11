@@ -1,6 +1,7 @@
 # Cake marbré healthy
 *Sans beurre et sans sucre raffiné, parfait pour une collation ou un petit-déjeuner gourmand.*
-Pour 1 cake de 20 cm
+
+**Portions :** Pour 1 cake de 20 cm
 
 ## Ingrédients
 * 200g de compote de pommes sans sucres ajoutés
@@ -20,11 +21,15 @@ Pour 1 cake de 20 cm
 6. Enfourne **35 minutes à 180°C**.
 
 ## Nutrition
-Macros estimées par tranche (pour 8 tranches)
-* **Calories :** 156 kcal
-* **Protéines :** 4,9g
-* **Glucides :** 19,6g
-* **Lipides :** 6,6g
+
+| | Pour 1 tranche |
+| --- | --- |
+| Calories | 156 kcal |
+| Protéines | 4,9g |
+| Glucides | 19,6g |
+| Lipides | 6,6g |
+
+*1 cake = 8 parts*
 
 ## Tags
 #chocolat #cake

@@ -1,4 +1,4 @@
-# Recette de Sablés
+# Sablés
 
 ## Ingrédients
 * 120 g de beurre mou

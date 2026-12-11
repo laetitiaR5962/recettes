@@ -29,11 +29,13 @@ Une fois que le cake est bien doré, plantez votre couteau au centre. S'il resso
 Laissez refroidir avant de déguster.
 
 ## Nutrition
-Pour 1 portion de 100g :
-- Calories : 286 kcal
-- Graisses : 18,2g
-- Glucides : 26,3g
-- Protéines : 4,2g
+
+| | Pour 100g |
+| --- | --- |
+| Calories | 286 kcal |
+| Protéines | 4,2g |
+| Glucides | 26,3g |
+| Lipides | 18,2g |
 
 ## Tags
 #chocolat #banane #cake

@@ -1,4 +1,4 @@
-# Recette de Brookies (mélange brownies & cookies)
+# Brookie
 
 ## Ingrédients
 
