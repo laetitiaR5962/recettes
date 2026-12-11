@@ -9,9 +9,13 @@
   --heading-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
+.content {
+  padding-top: 20px;
+}
+
 .markdown-section {
-    max-width: 90%;
-    padding-top: 0px;
+    max-width: 95%;
+    padding: 0px 0px 40px 0px;
 }
 
 /* Titres */
@@ -100,9 +104,18 @@
 
 /* Barre de recherche */
 
+.sidebar {
+  border-right: 1px solid var(--theme-color);
+}
+
+.sidebar .search {
+  border-bottom: 1px solid #3f5873;
+  margin-bottom: 10px;
+}
+
 .sidebar .search input {
   border-radius: 8px;
-  border: 1px solid #f1f5f9;
+  border: 1px solid #3f5873;
 }
 
 /* Dossiers pliables dans le menu */
@@ -142,6 +155,10 @@
 
 .sidebar li {
   margin: 1px 0px;
+}
+
+.sidebar>h1 {
+  margin: 0px;
 }
 
 /* Navigation mobile : bouton menu flottant en bas à droite */
@@ -184,6 +201,6 @@
     --base-font-size: 16px;
   }
   .markdown-section {
-    padding: 20px 15px 40px;
+    padding: 10px 10px 10px;
   }
 }
