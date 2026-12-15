@@ -14,8 +14,8 @@
 }
 
 .markdown-section {
-    max-width: 97%;
-    padding: 0px 0px 40px 0px;
+  max-width: 97%;
+  padding: 0px 0px 40px 0px;
 }
 
 /* Titres */
@@ -157,7 +157,7 @@
   margin: 1px 0px;
 }
 
-.sidebar>h1 {
+.sidebar > h1 {
   margin: 0px;
 }
 
@@ -202,5 +202,88 @@
   }
   .markdown-section {
     padding: 10px 10px 10px;
+  }
+}
+
+/* Impression : à garder en DERNIER dans le fichier */
+@media print {
+  /* Masquer le menu et les éléments d'interface */
+  .sidebar,
+  .sidebar-toggle,
+  .app-nav,
+  .github-corner,
+  .search,
+  .progress {
+    display: none !important;
+  }
+
+  /* Remettre le contenu à plat, sans décalage du menu */
+  html,
+  body {
+    height: auto !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+  .content {
+    position: static !important;
+    left: 0 !important;
+    width: 100% !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Pleine largeur */
+  .markdown-section {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Taille du texte réduite */
+  :root {
+    --base-font-size: 11pt !important;
+  }
+  body,
+  .markdown-section,
+  .markdown-section p,
+  .markdown-section li,
+  .markdown-section td,
+  .markdown-section th,
+  .markdown-section blockquote {
+    font-size: 11pt !important;
+    line-height: 1.4 !important;
+  }
+  .markdown-section table th {
+    background: transparent !important;
+    color: #000 !important;
+    font-weight: 600 !important;
+    border-bottom: 2px solid #3f5873 !important;
+  }
+
+  /* Confort d'impression */
+  .markdown-section img {
+    max-width: 100%;
+    page-break-inside: avoid;
+  }
+  .markdown-section h1,
+  .markdown-section h2,
+  .markdown-section h3 {
+    page-break-after: avoid;
+    margin-top: 12px !important;
+  }
+  .markdown-section h1 {
+    font-size: 20pt !important;
+  }
+  .markdown-section h2 {
+    font-size: 15pt !important;
+  }
+  .markdown-section h3 {
+    font-size: 13pt !important;
+  }
+  .markdown-section h4 {
+    font-size: 11.5pt !important;
+  }
+  @page {
+    margin: 1cm;
   }
 }
