@@ -259,6 +259,10 @@
     font-weight: 600 !important;
     border-bottom: 2px solid #3f5873 !important;
   }
+  .markdown-section table th,
+  .markdown-section table td {
+    padding: 4px 10px !important;
+  }
 
   /* Confort d'impression */
   .markdown-section img {
