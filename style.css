@@ -33,6 +33,7 @@
   font-family: var(--heading-font);
   color: var(--theme-color);
   margin-top: 20px !important;
+  margin-bottom: 5px !important;
 }
 
 .markdown-section h1 a.anchor,
@@ -70,6 +71,10 @@
   max-height: 200px;
 }
 
+.markdown-section p {
+  margin-top: 0px !important;
+}
+
 /* Citations utilisées comme astuces */
 .markdown-section blockquote {
   background: #fff0e0;
@@ -77,8 +82,8 @@
   border-radius: 0 8px 8px 0;
   color: #1e293b;
   padding-left: 10px;
-  margin-top: 5px;
-  margin-bottom: 5px;
+  margin-top: 10px;
+  margin-bottom: 10px;
 }
 
 .markdown-section > blockquote > p {
@@ -273,7 +278,6 @@
   .markdown-section h2,
   .markdown-section h3 {
     page-break-after: avoid;
-    margin-top: 12px !important;
   }
   .markdown-section h1 {
     font-size: 20pt !important;
