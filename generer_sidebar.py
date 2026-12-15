@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 racine = Path(__file__).parent  # Fichiers à ne pas lister dans le menu
-IGNORES = {"readme.md", "_sidebar.md", "index.md"}
+IGNORES = {"readme.md", "_sidebar.md", "index.md", "modele.md"}
 # Dossiers à ignorer
 DOSSIERS_IGNORES = {
     ".git",
